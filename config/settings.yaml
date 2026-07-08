@@ -1,0 +1,23 @@
+browser:
+  headless: true
+  timeout: 30000
+
+screenshots:
+  desktop:
+    width: 1440
+    height: 3000
+
+  tablet:
+    width: 768
+    height: 2500
+
+  mobile:
+    width: 390
+    height: 2500
+
+crawler:
+  retries: 3
+  wait_until: networkidle
+
+output:
+  directory: output

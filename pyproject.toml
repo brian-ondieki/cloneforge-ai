@@ -1,0 +1,19 @@
+[project]
+name = "cloneforge-ai"
+version = "0.1.0"
+description = "AI-powered website analysis and code generation"
+requires-python = ">=3.12"
+
+dependencies = [
+    "playwright",
+    "typer",
+    "rich",
+    "beautifulsoup4",
+    "lxml",
+    "pyyaml",
+    "pydantic",
+    "httpx"
+]
+
+[project.scripts]
+cloneforge = "cloneforge.cli:app"
